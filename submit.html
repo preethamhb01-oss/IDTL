@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Waste | EcoPerks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="dashboard-nav">
+
+    <div class="logo">🌱 EcoPerks</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="submit.html">Submit</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="leaderboard.html">Leaderboard</a>
+    </nav>
+
+</header>
+
+<main class="form-page">
+
+    <div class="form-header">
+        <h1>♻️ Submit a Waste Activity</h1>
+        <p>Help make your campus cleaner and earn EcoPoints.</p>
+    </div>
+
+    <form class="waste-form">
+
+        <label>Waste Type</label>
+
+        <select>
+            <option>Select waste type</option>
+            <option>Dry Waste</option>
+            <option>Wet Waste</option>
+            <option>E-Waste</option>
+            <option>Other</option>
+        </select>
+
+        <label>Dustbin QR / ID</label>
+
+        <input type="text"
+               placeholder="Enter or scan dustbin ID">
+
+        <label>Before Photo</label>
+
+        <input type="file" accept="image/*">
+
+        <label>After Photo</label>
+
+        <input type="file" accept="image/*">
+
+        <div class="info-box">
+            💡 Picking up waste from the ground can earn bonus EcoPoints.
+        </div>
+
+        <button class="btn primary full">
+            Submit for Verification
+        </button>
+
+    </form>
+
+</main>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
