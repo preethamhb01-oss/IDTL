@@ -1,5 +1,5 @@
 // EcoPerks local browser demo. Not a production authentication system.
-document.addEventListener("DOMContentLoaded", () => {
+function initEcoPerks() {
   const get = (key, fallback) => { try { return JSON.parse(localStorage.getItem("eco_"+key)) ?? fallback; } catch { return fallback; } };
   const save = (key, value) => localStorage.setItem("eco_"+key, JSON.stringify(value));
   const page = location.pathname.split("/").pop();
@@ -65,4 +65,5 @@ document.addEventListener("DOMContentLoaded", () => {
     if(cards[1]) cards[1].textContent=reports.length;
     if(cards[2]) cards[2].textContent=points();
   }
-});
+}
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initEcoPerks); else initEcoPerks();
