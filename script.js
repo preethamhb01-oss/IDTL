@@ -1,3 +1,5 @@
+if (!window.ecoPerksScriptLoaded) {
+window.ecoPerksScriptLoaded = true;
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -94,3 +96,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+const ecoScript = document.createElement("script");
+ecoScript.src = "javascript.js";
+document.head.appendChild(ecoScript);
+}
